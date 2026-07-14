@@ -1,0 +1,141 @@
+:root{
+    --primary:#b6895b;
+    --bg:#010101;
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    min-height:100vh;
+    padding:20px;
+}
+
+.edit-container{
+    max-width:700px;
+    margin:0 auto;
+    background:#111;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.edit-container h1{
+    text-align:center;
+    color:var(--primary);
+    margin-bottom:25px;
+}
+
+.edit-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.edit-form label{
+    color:white;
+    font-weight:500;
+}
+
+.edit-form input,
+.edit-form textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #333;
+    border-radius:8px;
+    background:#1a1a1a;
+    color:white;
+    font-size:15px;
+}
+
+.edit-form input:focus,
+.edit-form textarea:focus{
+    outline:none;
+    border-color:var(--primary);
+}
+
+.edit-form textarea{
+    resize:vertical;
+    min-height:120px;
+}
+
+.image-preview{
+    text-align:center;
+}
+
+.image-preview img{
+    width:180px;
+    max-width:100%;
+    border-radius:10px;
+    border:2px solid var(--primary);
+}
+
+.button-group{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+.btn-back,
+.btn-save{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    text-align:center;
+    text-decoration:none;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn-back{
+    background:#444;
+    color:white;
+}
+
+.btn-save{
+    background:var(--primary);
+    color:white;
+}
+
+.btn-back:hover,
+.btn-save:hover{
+    opacity:.9;
+    transform:translateY(-2px);
+}
+
+@media(max-width:768px){
+
+    body{
+        padding:10px;
+    }
+
+    .edit-container{
+        padding:20px;
+        border-radius:10px;
+    }
+
+    .edit-container h1{
+        font-size:24px;
+    }
+
+    .button-group{
+        flex-direction:column;
+    }
+
+    .btn-back,
+    .btn-save{
+        width:100%;
+    }
+
+    .image-preview img{
+        width:140px;
+    }
+}

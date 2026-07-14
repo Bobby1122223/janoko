@@ -1,0 +1,164 @@
+:root {
+  --primary: #b6895b;
+  --bg: #010101;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: #fff;
+}
+
+/* Header */
+.dashboard-header {
+  background: #111;
+  padding: 2rem;
+  border-bottom: 1px solid var(--primary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  color: var(--primary);
+  font-size: 2rem;
+}
+
+.dashboard-header a {
+  background: var(--primary);
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.dashboard-header a:hover {
+  opacity: .8;
+}
+
+/* Content */
+.dashboard-content {
+  padding: 3rem 7%;
+}
+
+.welcome-card {
+  background: #1a1a1a;
+  padding: 2rem;
+  border-radius: 15px;
+  border: 1px solid #333;
+  margin-bottom: 2rem;
+}
+
+.welcome-card h2 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+/* Menu Dashboard */
+.dashboard-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 1.5rem;
+}
+
+.menu-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 15px;
+  padding: 2rem;
+  text-align: center;
+  transition: .3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+}
+
+.menu-card h3 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.menu-card a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #fff;
+  background: var(--primary);
+  padding: .7rem 1.2rem;
+  border-radius: 8px;
+}
+
+.btn-tambah{
+    display:inline-block;
+    margin-bottom:20px;
+    background:#b6895b;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+}
+
+.table-coffee{
+    width:100%;
+    border-collapse:collapse;
+    background:#1a1a1a;
+}
+
+.table-coffee th,
+.table-coffee td{
+    border:1px solid #333;
+    padding:12px;
+    text-align:center;
+}
+
+.table-coffee th{
+    background:#b6895b;
+}
+
+.btn-edit{
+    background:#28a745;
+    color:white;
+    padding:8px 12px;
+    border-radius:5px;
+}
+
+.btn-hapus{
+    background:#dc3545;
+    color:white;
+    padding:8px 12px;
+    border-radius:5px;
+}
+
+.admin-container{
+    width: 100%;
+    overflow-x: auto;
+}
+
+table{
+    width: 100%;
+    min-width: 700px;
+}
+
+@media (max-width:768px){
+
+    h2{
+        font-size: 22px;
+    }
+
+    table{
+        font-size: 12px;
+    }
+
+    td,
+    th{
+        padding: 8px;
+    }
+
+}
